@@ -6,7 +6,6 @@
   <a href="https://github.com/mwhammadrez/r2vpn/releases/latest"><img src="https://img.shields.io/badge/Version-2.6.4-2563eb?style=for-the-badge&logo=android&logoColor=white" alt="Version 2.6.4"></a>
   <img src="https://img.shields.io/badge/Platform-Android%208%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8+">
   <img src="https://img.shields.io/badge/Architecture-arm64--v8a-0ea5e9?style=for-the-badge" alt="arm64-v8a">
-  <img src="https://img.shields.io/badge/License-Proprietary-64748b?style=for-the-badge" alt="Proprietary License">
 </p>
 
 <h1 align="center">R2vpn</h1>
