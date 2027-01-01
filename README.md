@@ -38,7 +38,7 @@ R2vpn چند موتور اتصال قدرتمند را هم‌زمان در اخ
 
 <p align="center">
   <a href="https://mmdrlx.ir/downloads/R2vpn-latest.apk">
-    <img src="assets/download-button.png" alt="دانلود مستقیم" width="520">
+    <img src="assets/download-button-blue.png" alt="دانلود مستقیم" width="520">
   </a>
 </p>
 
