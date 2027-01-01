@@ -101,3 +101,13 @@ R2vpn چند موتور اتصال قدرتمند را هم‌زمان در اخ
 برای مشاهده شرایط کامل به فایل [LICENSE](LICENSE) مراجعه کنید.
 
 > این ریپو صرفاً برای انتشار نسخه رسمی اپلیکیشن و لینک‌های دانلود است و **سورس‌کد اپلیکیشن در آن قرار ندارد**.
+
+---
+
+<div align="center">
+  <a href="https://github.com/mwhammadrez">
+    <img src="assets/midone-wordmark.png" alt="MidONe — Software Engineer · Network & Security" width="420">
+  </a>
+  <br><br>
+  <sub><b>Designed &amp; Developed by MidONe</b> · Software Engineer · Network &amp; Security</sub>
+</div>
