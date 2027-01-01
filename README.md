@@ -26,6 +26,20 @@
 
 ---
 
+## دانلود
+
+<p align="center">
+  <a href="https://mmdrlx.ir/downloads/R2vpn-latest.apk">
+    <img src="assets/download-button.png" alt="دانلود مستقیم APK از mmdrlx.ir" width="520">
+  </a>
+</p>
+
+- **دانلود مستقیم از هاست:** [R2vpn-latest.apk](https://mmdrlx.ir/downloads/R2vpn-latest.apk)
+- **GitHub Releases:** [آخرین نسخه (v2.6.4)](https://github.com/mwhammadrez/r2vpn/releases/latest)
+- **صفحه دانلود:** [mmdrlx.ir/downloads](https://mmdrlx.ir/downloads/)
+
+---
+
 ## مزایا و ویژگی‌ها
 
 - 🧠 **معماری چندموتوره (Multi-Engine):** ترکیب موتورهای قدرتمند **Xray**، **sing-box**، **WireGuard/WARP** و موتورهای اختصاصی **تونل DNS** (StormDNS، Soar، CottenDNS و Relay) در یک اپلیکیشن.
@@ -39,19 +53,7 @@
 
 ---
 
-## دانلود
-
-- **GitHub Releases:** [آخرین نسخه (v2.6.4)](https://github.com/mwhammadrez/r2vpn/releases/latest)
-- **صفحه دانلود:** [mmdrlx.ir/downloads](https://mmdrlx.ir/downloads/)
-- **لینک مستقیم APK:** [R2vpn-latest.apk](https://mmdrlx.ir/downloads/R2vpn-latest.apk)
-
-<p align="center">
-  <a href="https://github.com/mwhammadrez/r2vpn/releases/latest"><img src="https://img.shields.io/badge/Download_Latest_APK-GitHub_Releases-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest APK"></a>
-  &nbsp;
-  <a href="https://mmdrlx.ir/downloads/"><img src="https://img.shields.io/badge/Download-mmdrlx.ir-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download"></a>
-</p>
-
-### مشخصات نسخه ۲.۶.۴
+## مشخصات نسخه ۲.۶.۴
 
 | مشخصه | مقدار |
 |---|---|
